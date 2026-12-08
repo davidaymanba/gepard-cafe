@@ -1,0 +1,1097 @@
+{
+  "source": "https://oddmenu.com/ar/p/gepard",
+  "extractedAt": "2026-12-08T12:04:39.536Z",
+  "place": {
+    "name": {
+      "ar": "جيبارد كوفي",
+      "en": "Gepard Coffee"
+    },
+    "phone": "+966558982721",
+    "city": {
+      "ar": "الرياض",
+      "en": "RIYADH"
+    },
+    "tagline": {
+      "ar": "قهوة استثنائية، وأجواء راقية، وجلسات دافئة في الطابق السادس والعشرين، مع إطلالة ساحرة تستحق أن تطيل البقاء من أجلها.",
+      "en": "Exceptional coffee, elevated vibes, and cozy seating on the 26th floor with a view worth staying for."
+    },
+    "instagram": "https://www.instagram.com/gepardcoffee.sa",
+    "googleMaps": "https://maps.app.goo.gl/GYrYhPeqdajYfyQw7?g_st=iw",
+    "googleReviews": "https://maps.app.goo.gl/GYrYhPeqdajYfyQw7?g_st=iw",
+    "logo": "/images/menu/crop-bb633248-9a45-44be-a725-cdd652298cc8.webp",
+    "cover": "/images/menu/988df937-a5db-44f2-a363-33cf133be1c7.webp"
+  },
+  "brand": {
+    "themeColor": "#f7906c",
+    "pageBackground": "rgba(0, 0, 0, 0)",
+    "pageText": "rgb(76, 76, 76)",
+    "accentButton": "rgb(255, 255, 255)",
+    "logoDominant": [
+      {
+        "hex": "#f0f0f0",
+        "share": 11667
+      },
+      {
+        "hex": "#704020",
+        "share": 609
+      },
+      {
+        "hex": "#f0f0e0",
+        "share": 358
+      },
+      {
+        "hex": "#e0d0c0",
+        "share": 141
+      },
+      {
+        "hex": "#907050",
+        "share": 120
+      },
+      {
+        "hex": "#d0c0b0",
+        "share": 117
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cmvj3zj6400uguhp6xcrxg0lx",
+      "name": {
+        "ar": "Desserts",
+        "en": "Desserts"
+      }
+    },
+    {
+      "id": "cmvj3hs3o00t5uhp6eetoxs3f",
+      "name": {
+        "ar": "Drinks",
+        "en": "Drinks"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "cmvj4141400uiuhp63onz490q",
+      "group": {
+        "id": "cmvj3zj6400uguhp6xcrxg0lx",
+        "ar": "الحلويات",
+        "en": "Desserts"
+      },
+      "name": {
+        "ar": "الحلويات",
+        "en": "desserts"
+      },
+      "description": {
+        "ar": "",
+        "en": ""
+      },
+      "image": "/images/menu/crop-c96fd921-3288-447c-81bc-dd514185b8ac.webp"
+    },
+    {
+      "id": "cmvjbyomn01yauhp6s15rc4ee",
+      "group": {
+        "id": "cmvj3hs3o00t5uhp6eetoxs3f",
+        "ar": "المشروبات",
+        "en": "Drinks"
+      },
+      "name": {
+        "ar": "مشروبات ساخنة",
+        "en": "HOT DRINKS"
+      },
+      "description": {
+        "ar": "",
+        "en": ""
+      },
+      "image": null
+    },
+    {
+      "id": "cmvjbsr0101wnuhp6lelj3b6l",
+      "group": {
+        "id": "cmvj3hs3o00t5uhp6eetoxs3f",
+        "ar": "المشروبات",
+        "en": "Drinks"
+      },
+      "name": {
+        "ar": "مشروبات باردة",
+        "en": "COLD DRINKS"
+      },
+      "description": {
+        "ar": "",
+        "en": ""
+      },
+      "image": null
+    },
+    {
+      "id": "cmw58ow4m03vrxc1jmfp102ib",
+      "group": {
+        "id": "cmvj3hs3o00t5uhp6eetoxs3f",
+        "ar": "المشروبات",
+        "en": "Drinks"
+      },
+      "name": {
+        "ar": "جيبارد كوكتيلز",
+        "en": "Gepard Cocktails"
+      },
+      "description": {
+        "ar": "",
+        "en": ""
+      },
+      "image": null
+    },
+    {
+      "id": "cmxdho6u9064fxc6b36jvrium",
+      "group": {
+        "id": "cmvj3hs3o00t5uhp6eetoxs3f",
+        "ar": "المشروبات",
+        "en": "Drinks"
+      },
+      "name": {
+        "ar": "بوكسات جيبارد",
+        "en": "GEPARD BOXES"
+      },
+      "description": {
+        "ar": "",
+        "en": ""
+      },
+      "image": "/images/menu/crop-c6966df3-8047-49c0-9e81-48d335b96fca.webp"
+    }
+  ],
+  "items": [
+    {
+      "id": "cmws7xp3w05jqxcq0nzwu7unb",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "روسا",
+        "en": "Cherry mojito"
+      },
+      "description": {
+        "ar": "موهيتو منعش يجمع بين نكهة الشيري الغنية ولمسة اليوزو الحمضية وحلاوة قصب السكر، مع الصودا الفوّار",
+        "en": "refreshing mojito combining rich cherry notes, the vibrant citrus taste of yuzu, and the natural sweetness of cane sugar, finished with sparkling soda for a perfectly balanced fruity experience."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-00dd9a88-a90f-4eaa-afda-d2dc342b52d6.webp"
+    },
+    {
+      "id": "cmxdhsxym0652xc6bakxotrpz",
+      "categoryId": "cmxdho6u9064fxc6b36jvrium",
+      "name": {
+        "ar": "بوكس قهوة اليوم ايوانا",
+        "en": "IWANA COFFE DAY BOX"
+      },
+      "description": {
+        "ar": "قهوة كولومبية ناعمة ومتوازنة، بنكهة الكراميل والشوكولاتة ولمسة مكسرات. بوكس جاهز للمشاركة يكفي من 7 إلى 8 أشخاص، يجيك ساخن ومعه الأكواب.",
+        "en": "Smooth, balanced Colombian coffee with notes of caramel, chocolate and a touch of nuts. A ready-to-share box serving 7 to 8 people, served hot with cups included."
+      },
+      "price": 69,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-f856b665-b4a3-4931-9a70-f523f647707c.webp"
+    },
+    {
+      "id": "cmxdf7d50060dxc6bq1sscrhe",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "جيبارد سكواد",
+        "en": "Gepard Squad"
+      },
+      "description": {
+        "ar": "تجربة شوكولاتة لا تُقاوم! طبقات غنية من كريمة الشوكولاتة الفاخرة مع بسكويت ناعم يذوب مع كل لقمة، بتناغم مثالي يجمع بين القوام الكريمي والمذاق الشوكولاتي الغني. حلى يأسر الحواس ويمنحك لحظات من المتعة في كل قطعة! 🍫",
+        "en": "An exquisite chocolate indulgence featuring luscious layers of velvety chocolate cream and delicately soft biscuits. Beautifully balanced in flavor and texture, each bite melts effortlessly, delivering a deeply satisfying chocolate experience with a touch of pure elegance."
+      },
+      "price": 36,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-472a0f22-8a3b-446b-8cd7-7a21fdeb4966.webp"
+    },
+    {
+      "id": "cmvl25vix02ekxc0jjf3ibung",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "دريب شبام",
+        "en": "V60 SHIBAM"
+      },
+      "description": {
+        "ar": "قهوة يمنية مختصة تُحضّر بالتقطير من بنّ شِبام الأصيل، تفوح بعبير عطري غني وتتميّز بمذاق ناعم ونكهات متفرّدة، تحتفي بعراقة البن اليمني في تجربة قهوة استثنائية.",
+        "en": "A premium Yemeni pour-over coffee, showcasing the rich heritage of Shibam beans with an aromatic profile and a smooth, distinctive finish."
+      },
+      "price": 34,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-a2e9cd7a-062a-44d9-8220-d5747e8d68ef.webp"
+    },
+    {
+      "id": "cmvjbw0do01xouhp68p6ef6w6",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "ايس دريب شبام",
+        "en": "ICE V60 SHIBAM"
+      },
+      "description": {
+        "ar": "انتعاش القهوة اليمنية الأصيلة في كل رشفة! ☕ قهوة شِبام المقطّرة على البارد، تفوح بعبير البن الغني وتأسرك بمذاق عميق وناعم، تتناغم فيه أصالة النكهة مع انتعاش بارد ولمسة نقية تداعب حواسك. تجربة استثنائية تأخذك في رحلة إلى عراقة البن اليمني، من أول رشفة",
+        "en": "A refreshing iced pour-over made with premium Yemeni Shibam beans, delivering a rich aroma and a smooth, distinctive flavor with a crisp finish."
+      },
+      "price": 36,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-f307ec03-5b12-4851-831f-1fb4561b52c0.webp"
+    },
+    {
+      "id": "cmvl2gxap02eyxc0jd6k71teg",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "ايس دريب الشميسي",
+        "en": "ICE V60 ALSHEMISI"
+      },
+      "description": {
+        "ar": "قهوة مقطّرة باردة من أجود أنواع بنّ الشميسي، تنساب بنعومة بنكهات عطرية غنية ومذاق متوازن، يكتمل بلمسة نقية وانتعاش يدوم مع كل رشفة. تجربة قهوة استثنائية تجمع بين أصالة البن وانتعاش التقطير البارد.",
+        "en": "A refreshing iced pour-over brewed from premium Alshemisi beans, offering a smooth, aromatic flavor with a crisp and clean finish."
+      },
+      "price": 32,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-bf40c501-0092-4b9a-b122-973eb85c52ab.webp"
+    },
+    {
+      "id": "cmvl1x8pq026txc0jlkrzifh1",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "دريب الشميسي",
+        "en": "V60 ALSHEMISI"
+      },
+      "description": {
+        "ar": "قهوة مختصة تُحضّر بعناية من أجود أنواع بنّ الشميسي، تفوح بعبير غني وتتميّز بمذاق أصيل ومتوازن، لتمنحك تجربة قهوة استثنائية تحتفي بجودة البن وعمق نكهته.",
+        "en": "A carefully crafted pour-over coffee featuring premium Alshemisi beans, delivering an authentic coffee experience with a rich aroma and a smooth, balanced finish."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-223f49ce-547f-4317-ac72-db5da309e75c.webp"
+    },
+    {
+      "id": "cmxdhz22z065hxc6biqyl04d1",
+      "categoryId": "cmxdho6u9064fxc6b36jvrium",
+      "name": {
+        "ar": "بوكس قهوة اليوم الربوة",
+        "en": "AL-RABWA COFFEE DAY BOX"
+      },
+      "description": {
+        "ar": "قهوة إثيوبية عطرية ومنعشة، بنكهة الزهور والحمضيات ولمسة من التوت. بوكس جاهز للمشاركة يكفي من 7 إلى 8 أشخاص، يُقدَّم ساخنًا مع الأكواب.",
+        "en": "Aromatic, refreshing Ethiopian coffee with floral and citrus notes and a touch of berries. A ready-to-share box serving 7 to 8 people, served hot with cups included"
+      },
+      "price": 69,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-f69a37fb-e790-4007-9c61-b517ee1443c2.webp"
+    },
+    {
+      "id": "cmws7sioe05jgxcq0v01pjtfi",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "لا دولتشي",
+        "en": "Dragon MOJITO"
+      },
+      "description": {
+        "ar": "موهيتو استوائي يجمع بين حلاوة الليتشي ونكهة فاكهة التنين ولمسة اليوزو الحمضية المنعشة، مع فقاعات الصودا في مزيج متوازن يجمع بين الحلاوة والانتعاش.",
+        "en": "A tropical mojito blending the delicate sweetness of lychee and dragon fruit with the refreshing citrus notes of yuzu, finished with sparkling soda for a perfectly balanced and refreshing experience."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-565aa1f6-6c5c-485e-85f0-a73da50edf87.webp"
+    },
+    {
+      "id": "cmx6kq74805bqxcx6w4tf2cqs",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "Tara- مسيو",
+        "en": "Tara -مسيو"
+      },
+      "description": {
+        "ar": "طبقات غنية من  ال Tara-مسيو الكريمي بقوامه الناعم والمميز، مغطاة بصوص الشوكولاتة البلجيكية الفاخرة السائلة التي تنساب فوقه لتمنحك تجربة استثنائية من النكهات الغنية في كل لقمه",
+        "en": "Layers of rich, creamy Tara-مسيو topped with a generous pour of luxurious Belgian melted chocolate, creating the perfect blend of velvety texture and indulgent chocolate flavor in every bite."
+      },
+      "price": 34,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-bf353048-c45f-43cc-b5e8-6b27c2998d0f.webp"
+    },
+    {
+      "id": "cmvl2f71j02euxc0jtndnsppa",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "ايس دريب رواق",
+        "en": "ICE V60 RIWAQ"
+      },
+      "description": {
+        "ar": "قهوة مقطّرة باردة تفوح بعبير البن الغني، وتوقظ حواسك بمذاق ناعم ومتوازن ولمسة منعشة في كل رشفة. تجربة قهوة تجمع بين النكهة الأصيلة والانتعاش الحيوي، لتمنح يومك بداية مختلفة ومذاقًا",
+        "en": "A refreshing iced pour-over with a rich aroma and a smooth, balanced flavor, delivering a crisp and refreshing coffee experience."
+      },
+      "price": 32,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-2242d1f0-3294-4fab-b29d-41bab893980e.webp"
+    },
+    {
+      "id": "cmvjbzmeq022duhp66usqvoe3",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "دريب رواق",
+        "en": "V60 RIWAQ"
+      },
+      "description": {
+        "ar": "قهوة مقطّرة بعناية، تفوح بعبير غني وتتميّز بمذاق ناعم ومتوازن، لتمنحك تجربة قهوة راقية تحتفي بأصالة النكهة وجودة التحضير.",
+        "en": "A carefully brewed pour-over coffee with a rich aroma and a smooth, balanced taste, crafted for a refined and satisfying coffee experience."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-ae19483f-bd1e-40fb-9749-3dc94c2f13de.webp"
+    },
+    {
+      "id": "cmvj4th9w00vquhp6axigquv4",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "كرنشي كرامل كيك",
+        "en": "Crunchy Caramel Cake"
+      },
+      "description": {
+        "ar": "طبقات من الكيك الطري وكريمة الكراميل الغنية، تتخللها قطع مقرمشة تضيف قرمشة لذيذة، في مزيج يجمع بين الحلاوة الكريمية والنكهة الغنية والقوام المقرمش في كل قطعة.",
+        "en": "Layers of soft cake, creamy caramel, and irresistible crunchy pieces, bringing together buttery sweetness and a delightful crunch in every bite."
+      },
+      "price": 42,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-cce10d37-033a-4d27-8131-8ae5cfbcd7c9.webp"
+    },
+    {
+      "id": "cmws7ule205jlxcq0ydll3rgb",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "تروبيك نوفا",
+        "en": "TROPICAL MOJITO"
+      },
+      "description": {
+        "ar": "موهيتو تروبيكال يجمع بين مزيج الفواكه الاستوائية ونكهة اليوزو الحمضية المنعشة، مع الصودا الفوّارة في تجربة غنية بالنكهات ومتوازنة بين الحلاوة والانتعاش.",
+        "en": "A tropical mojito combining exotic fruit flavors with the refreshing citrus notes of yuzu, topped with sparkling soda for a vibrant and perfectly balanced taste."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-39dd8805-6bdd-4c44-ae7b-b2191089363e.webp"
+    },
+    {
+      "id": "cmvmf2d1v05w6xc0je3y21ta7",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "ايس تي باشن فروت",
+        "en": "ICED TEA PASSION"
+      },
+      "description": {
+        "ar": "مزيج منعش من فاكهة الباشن فروت الاستوائية والشاي المثلج، يجمع بين الحلاوة الفاكهية والانتعاش المنعش في توازن مثالي. كل رشفة تأخذك إلى أجواء استوائية ساحرة!",
+        "en": "A refreshing burst of tropical passion fruit blended with chilled tea, delivering the perfect balance of fruity sweetness and a crisp, invigorating finish. Every sip is a little taste of paradise!"
+      },
+      "price": 24,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-d5fad63e-85be-4cb7-af9a-7d02cc3140c2.webp"
+    },
+    {
+      "id": "cmvj4w3lp00wkuhp6l29y9yow",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "هوني مادفيك كيك",
+        "en": "Honey Medovik Cake"
+      },
+      "description": {
+        "ar": "طبقات رقيقة من كيك العسل الطري، تتخللها كريمة حريرية غنية، في تناغم شهي يجمع بين حلاوة العسل وقوام يذوب في الفم، ليمنحك تجربة حلوة لا تُقاوم.",
+        "en": "Layers of delicate honey cake filled with silky cream, creating a beautifully balanced dessert with rich honey notes and a melt-in-your-mouth texture."
+      },
+      "price": 38,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-20eafe6f-256d-4b04-97b4-3d819f64bd25.webp"
+    },
+    {
+      "id": "cmvjbyxjw01yeuhp6yuf09l8x",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "دريب قوجي",
+        "en": "V60 GUJI"
+      },
+      "description": {
+        "ar": "قهوة مقطّرة بعناية من أجود أنواع بنّ قوجي، تفوح بعبير عطري غني وتتميّز بمذاق متوازن ونكهات نابضة بالحيوية، تنساب بنعومة لتمنحك تجربة قهوة أصيلة بنهاية نقية ومميزة.",
+        "en": "A carefully brewed pour-over featuring premium Guji coffee beans, offering a vibrant aroma and a beautifully balanced flavor with a smooth, clean finish."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-1a4acb3d-cdc3-4ffd-b1ce-f3dcf4b74f0c.webp"
+    },
+    {
+      "id": "cmvjbtkc501wvuhp6vff8cz22",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "أيس دريب عوجي",
+        "en": "ICE V60 GUJI"
+      },
+      "description": {
+        "ar": "قهوة مقطّرة باردة من أجود أنواع بنّ قوجي، تفوح بعبير عطري غني وتتميّز بمذاق ناعم ومتوازن، مع لمسة نقية وانتعاش يبرز أصالة البن وروعة نكهته.",
+        "en": "A refreshing iced pour-over brewed from premium Guji beans, offering a vibrant aroma and a smooth, balanced flavor with a crisp, clean finish."
+      },
+      "price": 32,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-a60cb9dd-e712-4b74-ad45-862e143f4689.webp"
+    },
+    {
+      "id": "cmvjc3em2023cuhp6ook1svs1",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "كوفي داي ايوانا",
+        "en": "COFFEE DAY Aywana"
+      },
+      "description": {
+        "ar": "قهوة سوداء من أجود أنواع البن الكولومبي، تتميّز بعبير غني ومذاق ناعم ومتوازن، مع نكهة أصيلة ونهاية مُرضية تمنح عشّاق القهوة تجربة دافئة تجمع بين البساطة وال",
+        "en": "Sourced from premium Colombian beans, this classic black coffee delivers a smooth, well-balanced flavor with a rich aroma. A perfect choice for those who enjoy a comforting cup with a distinctive taste and a satisfying finish."
+      },
+      "price": 18,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-33e8fdbf-8464-4a27-abbe-9517caf03e18.webp"
+    },
+    {
+      "id": "cmvmf4pnn05wfxc0j3wkpduvc",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "ايس تي روزبيري",
+        "en": "ICED TEA RASPBERRY"
+      },
+      "description": {
+        "ar": "مزيج منعش من الشاي المثلج والتوت الأحمر الغني، بنكهة فاكهية زاهية وحلاوة متوازنة بعناية. انتعاش مثالي يجمع بين المذاق الفاكهي المنعش والخفة في كل رشفة.",
+        "en": "A refreshing blend of chilled tea and luscious raspberry, bursting with vibrant berry flavor and a perfectly balanced sweetness. Fruity, crisp, and irresistibly refreshing with every sip."
+      },
+      "price": 24,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-2d1436e4-2dcf-4fa3-abfd-65a5c7de17e1.webp"
+    },
+    {
+      "id": "cmvl2i6oo02f2xc0jm0dn0fju",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "قهوة اليوم الربوة",
+        "en": "ICE Coffee Day AL-RABWA"
+      },
+      "description": {
+        "ar": "قهوة اليوم المُحضّرة بالتخمير البارد من بنّ الربوة، تتميز بمذاق كلاسيكي ناعم وعبير غني، لتمنحك انتعاشًا مثاليًا وتجربة قهوة مميزة في كل رشفة.",
+        "en": "A refreshing cold brew of the day, featuring Al-Rabwa coffee with a smooth, classic flavor and a rich aroma, perfect for a refreshing coffee break."
+      },
+      "price": 22,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-08b484a9-a0f4-427a-933f-5f986f0244f3.webp"
+    },
+    {
+      "id": "cmvj4vfeb00w6uhp605mhim7v",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "جيبارد تراميسو",
+        "en": "Gepard Tiramisu"
+      },
+      "description": {
+        "ar": "طبقات من أصابع البسكويت المشبّعة بالقهوة، تتداخل مع كريمة الماسكاربوني المخملية، وتُختتم برشة من الكاكاو الغني. حلوى إيطالية كلاسيكية تجمع بين مرارة القهوة ونعومة الكريمة في تناغم لا يُقاوم.",
+        "en": "Layers of coffee-soaked ladyfingers and velvety mascarpone cream, finished with a delicate dusting of cocoa for a rich, indulgent Italian classic."
+      },
+      "price": 42,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-08619f00-c050-438b-a425-b3613b5f2645.webp"
+    },
+    {
+      "id": "cmvj46drl00uuuhp6116v29i8",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "مانجو كريم كيك",
+        "en": "Mango Cream Cake"
+      },
+      "description": {
+        "ar": "كيكة هشة وخفيفة بطبقات من الكريمة الحريرية والمانجو الغنية، تجمع بين الحلاوة الاستوائية والقوام الكريمي الناعم في مزيج شهي يفيض بالنكهة والانتعاش.",
+        "en": "A soft, fluffy cake layered with silky cream and luscious mango, bringing together tropical sweetness and delicate creaminess in every bite."
+      },
+      "price": 40,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-4f0791bc-5238-4ba0-8890-367c40ba3409.webp"
+    },
+    {
+      "id": "cmvky4gl201kcxc0jlz6e6eyp",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "كوفي داي الربوة",
+        "en": "HOT COFFEE DAY AL-RABWA"
+      },
+      "description": {
+        "ar": "قهوة سوداء من أجود أنواع البن الإثيوبي، تتميّز بمذاق غني وناعم وعبير عطري فريد، تحتفي بأصالة القهوة ونقاء نكهتها لتمنحك تجربة استثنائية لعشّاق القهوة الأصيلة.",
+        "en": "Brewed from premium Ethiopian beans, this classic black coffee offers a smooth, rich taste with a distinctive aroma. Perfect for those who appreciate the authentic character of coffee in its purest form."
+      },
+      "price": 18,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-6631c501-148d-4a5d-b1fb-2f5eb81e49f6.webp"
+    },
+    {
+      "id": "cmvjbty0x01wzuhp6zgr00tiz",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "ايس كوفي داي ايوانا",
+        "en": "ICE COFFEE DAY Aywana"
+      },
+      "description": {
+        "ar": "قهوة كولومبية مثلجة تجمع بين المذاق الناعم والنكهة المتوازنة، بعبير البن الغني وانتعاش مثالي يمنحك تجربة قهوة أصيلة ومميزة.",
+        "en": "A refreshing iced Colombian classic with a smooth, balanced flavor and a rich coffee aroma, perfect for a crisp and satisfying coffee break."
+      },
+      "price": 22,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-aa6be673-65ef-4861-b673-630a44d41906.webp"
+    },
+    {
+      "id": "cmvlikps7044jxc0jn1fiw7e7",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "ايس تي خوخ",
+        "en": "Iced tea peach"
+      },
+      "description": {
+        "ar": "مزيج منعش يجمع بين حلاوة الخوخ الرقيقة والشاي المثلج، بنكهة فاكهية ناعمة وانتعاش متوازن. رشفة خفيفة ولذيذة تمنحك الانتعاش والاسترخاء في كل لحظة.",
+        "en": "Delicately sweet peach meets freshly chilled tea in a smooth, refreshing blend. Light, fruity, and beautifully crisp, it's the perfect sip to cool down and unwind."
+      },
+      "price": 24,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-9579c4f8-ac16-41ea-b9fa-231b0e08826f.webp"
+    },
+    {
+      "id": "cmvjbwzsd01xyuhp61m7xkp3e",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "ايس امريكانو",
+        "en": "ICE AMERICANO"
+      },
+      "description": {
+        "ar": "جرعة إسبريسو غنية تمتزج بالماء البارد ومكعبات الثلج، لتمنحك قهوة منعشة بعبير آسر ومذاق متوازن ونهاية نقية توقظ حواسك وتنعش يومك!",
+        "en": "A bold shot of espresso blended with cold water and ice, delivering a smooth, refreshing coffee with a rich aroma and a clean finish."
+      },
+      "price": 26,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-ee88398a-79ee-4af2-947f-d5353382a2db.webp"
+    },
+    {
+      "id": "cmvjby2xx01y7uhp61cz0iju0",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "باشن بوب",
+        "en": "PASSION POP"
+      },
+      "description": {
+        "ar": "انفجار من الباشن فروت الاستوائي والنعناع والليمون الحامض والصودا الفوّارة، بنكهات نابضة بالحياة في كل رشفة.",
+        "en": "A refreshing pop of tropical passion fruit, mint, zesty lime, and sparkling soda, bursting with vibrant flavors in every sip."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-8e0f334d-4c9a-460c-8423-8d226804e546.webp"
+    },
+    {
+      "id": "cmvjc159u022vuhp6lap9jsu7",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "لاتيه",
+        "en": "LATTE"
+      },
+      "description": {
+        "ar": "مزيج متناغم من الإسبريسو الغني والحليب المبخّر، تعلوه طبقة ناعمة من الرغوة الكريمية، ليمنحك مذاقًا مخمليًا يجمع بين قوة القهوة ونعومة الحليب في تجربة دافئة ومفعمة باللذة.",
+        "en": "A smooth blend of rich espresso and steamed milk, topped with a delicate layer of foam for a creamy, comforting coffee experience."
+      },
+      "price": 24,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-ad8ca5c7-168e-45f8-a82e-3e497a65037c.webp"
+    },
+    {
+      "id": "cmvj4xeo700wpuhp6c6tlwd7l",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "مانجو شو بايتس",
+        "en": "Mango Choux Bites"
+      },
+      "description": {
+        "ar": "قطع صغيرة من عجينة الشو الهشّة، محشوّة بكريمة ناعمة ونكهة المانجو الاستوائية الغنية، تجمع بين الحلاوة اللذيذة والانتعاش الفاكهي في لقيمات لا تُقاوم.",
+        "en": "Delicate, bite-sized choux pastries filled with creamy goodness and a luscious mango flavor, offering a delightful balance of sweetness and tropical freshness in every bite."
+      },
+      "price": 36,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-462a06f7-ac2e-4635-a02f-c3d2e07d1c47.webp"
+    },
+    {
+      "id": "cmvjbxu4b01y3uhp6432dytlk",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "جيبارد فيز",
+        "en": "GEPARD FIZZ"
+      },
+      "description": {
+        "ar": "انتعاش فوّار ينبض بالحيوية! مزيج من الحمضيات المنعشة والنعناع الطازج، بلمسة فاكهية غنية وفقاعات متلألئة تمنحك نكهة جريئة وانتعاشًا يخطف الحواس مع كل رشفة!",
+        "en": "A refreshing, fizzy blend of citrus and fresh mint with a burst of fruity flavor, delivering a crisp and invigorating twist in every sip."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-327e3d86-3afc-4c6e-8640-dc103f86ad3b.webp"
+    },
+    {
+      "id": "cmvj42bys00umuhp6z1url68o",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "ستروبيري شو بايتس",
+        "en": "Strawberry Choux Bites"
+      },
+      "description": {
+        "ar": "قطع صغيرة من عجينة الشو الهشّة، محشوّة بكريمة حريرية ونكهة الفراولة الحلوة، تجمع بين خفة القوام والحلاوة الفاكهية في لقيمات صغيرة مليئة باللذة.",
+        "en": "Delicate, bite-sized choux pastries filled with silky cream and sweet strawberry flavor, offering a delightful balance of lightness and fruity sweetness in every bite."
+      },
+      "price": 36,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-7af88bf1-4e01-4267-814c-cba5155b69c1.webp"
+    },
+    {
+      "id": "cmvjc0ll7022quhp6e951v6ex",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "كابتشينو",
+        "en": "CAPPUCCINO"
+      },
+      "description": {
+        "ar": "تناغم مثالي بين الإسبريسو الغني والحليب المبخّر، بقوام مخملي ناعم يحافظ على قوة القهوة وعمق نكهتها. تجربة استثنائية لعشّاق القهوة القوية بلمسة كريمية ناعمة.",
+        "en": "A perfect harmony of bold espresso and steamed milk, creating a smooth, velvety texture while preserving the coffee’s rich character. Ideal for those who enjoy a strong yet silky cup."
+      },
+      "price": 24,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-e781e89c-776d-4166-9afc-b66c48f20bbe.webp"
+    },
+    {
+      "id": "cmvjbvp0401xkuhp6iziicg1i",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "ايس سبانيش لاتيه",
+        "en": "ICE SPANISH LATTE"
+      },
+      "description": {
+        "ar": "مزيج كريمي من الإسبريسو الغني والحليب البارد والحليب المكثف المحلّى، يُقدّم فوق الثلج ليمنحك قوامًا مخمليًا ومذاقًا غنيًا بحلاوة متوازنة تدلّل حواسك.",
+        "en": "A creamy blend of rich espresso, cold milk, and sweet condensed milk, served over ice for a smooth, indulgent coffee with the perfect balance of sweetness."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-10c2b699-ab44-4ab7-ae2e-c5a427ef7bc1.webp"
+    },
+    {
+      "id": "cmvl1xpwu026xxc0j1q5r73w0",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "اسبريسو طويق",
+        "en": "ESPRESSO TUWAIQ"
+      },
+      "description": {
+        "ar": "إسبريسو غني بقوام ممتلئ وعبير آسر، يجمع بين قوة النكهة وعمق المذاق ونعومة تدوم، بتوليفة استثنائية صُمّمت لعشّاق القهوة الأصيلة.",
+        "en": "A bold, full-bodied espresso blend crafted for a rich aroma, intense flavor, and a smooth, lingering finish. A distinctive blend for true coffee lovers."
+      },
+      "price": 18,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-db1f76e7-e8be-4507-b452-114405948cb1.webp"
+    },
+    {
+      "id": "cmvqilov905fexcw3su3ym3mb",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "مانجو ماتشا",
+        "en": "MANGO MATCHA"
+      },
+      "description": {
+        "ar": "مزيج استوائي يجمع بين حلاوة المانجو الغنية ونكهة الماتشا العشبية المميزة، بطبقات متناسقة وألوان جذابة تمنحك تجربة منعشة تجمع بين جرأة النكهة ونعومة المذاق.",
+        "en": "A vibrant blend of sweet, juicy mango and earthy matcha, layered in perfect harmony. Bursting with tropical freshness and a delicate tea flavor, this refreshing drink offers a unique balance of fruity sweetness and smooth matcha."
+      },
+      "price": 34,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-4cf9406f-04a1-41c0-9628-c7d1c8546a4e.webp"
+    },
+    {
+      "id": "cmvjbv3ey01xcuhp60uina7k2",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "أيس الفريدو",
+        "en": "ICE ALFREDO"
+      },
+      "description": {
+        "ar": "مزيج كريمي بارد بقوام مخملي ومذاق غني، يجمع بين النعومة والدلال ليمنحك تجربة منعشة ولذيذة تدلّل حواسك.",
+        "en": "A creamy, refreshing blend with a smooth texture and a rich, indulgent flavor, served chilled for a delightful treat."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-882ee761-a487-48bd-aa64-89b3c9564678.webp"
+    },
+    {
+      "id": "cmvj4tvv800vuuhp66i6frl0i",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "بينك بيري كيك",
+        "en": "Pink Berry Cake"
+      },
+      "description": {
+        "ar": "كيكة هشة وخفيفة بطبقات من الكريمة الناعمة ونكهات التوت الغنية، تجمع بين الحلاوة اللذيذة والانتعاش الفاكهي في كل قطعة، لتمنحك تجربة حلوة تنبض بالنكهة.",
+        "en": "A delicate, fluffy cake layered with smooth cream and luscious berry flavors, delivering a delightful blend of sweetness and fruity freshness in every bite."
+      },
+      "price": 40,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-857a9911-4c45-43da-91bd-a66f3bd31866.webp"
+    },
+    {
+      "id": "cmvjc30ij0238uhp63cu57ng4",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "اسبريسو فازندا",
+        "en": "ESPRESSO Fazenda"
+      },
+      "description": {
+        "ar": "إسبريسو فاخر من حبوب فازيندا المختارة، يُقدّم بتركيز غني ونكهة عميقة، مع قوام متوازن ولمسة نهائية ناعمة تبرز أصالة القهوة وجودتها في كل فنجان.",
+        "en": "A premium espresso crafted from carefully selected Fazenda beans, delivering a rich, full-bodied flavor with a smooth finish and a beautifully balanced profile that highlights the coffee’s distinctive character."
+      },
+      "price": 16,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-966aa4c8-00e8-4dc7-81a7-7595d4a95f19.webp"
+    },
+    {
+      "id": "cmvj4uk5x00w2uhp6u861xvad",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "جيبارد شيري كيك",
+        "en": "Gepard Cherry Cake"
+      },
+      "description": {
+        "ar": "كيكة هشة وناعمة بطبقات من الكريمة الغنية والكرز المنعش، تجمع بين الحلاوة الغنية والحموضة الفاكهية في تناغم شهي يمنحك تجربة حلوة لا تُقاوم.",
+        "en": "A soft, delicate cake layered with creamy filling and sweet-tart cherries, offering a delightful balance of fruity freshness and rich sweetness in every bite."
+      },
+      "price": 36,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-21c2b361-6eb7-4f87-8e66-7c30cb8a2f52.webp"
+    },
+    {
+      "id": "cmvjbt4yf01wruhp6kr2mwrqv",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "ماتشا سيقنتشر",
+        "en": "MATCHA SIGNATURE"
+      },
+      "description": {
+        "ar": "مزيج مخملي من الماتشا الفاخرة بنكهتها العشبية الغنية ولمسة حلاوة رقيقة، يمتزج بنعومة ليمنحك تجربة كريمية تجمع بين عمق النكهة والانتعاش.",
+        "en": "A creamy blend of premium matcha with a smooth, earthy flavor and a delicate touch of sweetness, crafted for a rich and refreshing experience."
+      },
+      "price": 30,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-7debad0c-5c63-41d6-aac8-4ec4336d0e0c.webp"
+    },
+    {
+      "id": "cmvjbusij01x8uhp601d7aa27",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "أيس كراميل لاتيه",
+        "en": "ICE CARAMEL LATTE"
+      },
+      "description": {
+        "ar": "مزيج شهي من الإسبريسو الغني والحليب الكريمي ولمسات الكراميل الحلوة، يُقدّم فوق الثلج بقوام مخملي ومذاق متوازن، يكتمل بحلاوة الكراميل الآسرة.",
+        "en": "A chilled blend of rich espresso, creamy milk, and sweet caramel, served over ice for a smooth, indulgent coffee with a delightful caramel finish."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-78a5c6e9-91af-4543-b8d9-067c8aef87e7.webp"
+    },
+    {
+      "id": "cmvjbubpc01x3uhp6j27dsx4b",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "أيس تشوكلت",
+        "en": "ICE CHOCOLATE"
+      },
+      "description": {
+        "ar": "مزيج غني من الشوكولاتة الفاخرة والحليب البارد، بقوام كريمي مخملي ومذاق شوكولاتي عميق، يمنحك متعة الانتعاش ودلال الشوكولاتة في كل كوب.",
+        "en": "A rich blend of smooth chocolate and chilled milk, served over ice for a creamy, indulgent treat with a deliciously chocolatey finish."
+      },
+      "price": 32,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-d432b8b5-d1d0-4aa0-9db5-5388f0788285.webp"
+    },
+    {
+      "id": "cmvjc2jf80234uhp6hpu70r48",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "كورتادو",
+        "en": "CORTADO"
+      },
+      "description": {
+        "ar": "مزيج متناغم من الإسبريسو الغني والحليب المبخّر، يجمع بين قوة القهوة وعمق نكهتها وقوام الحليب المخملي. توازن مثالي لعشّاق القهوة القوية والمذاق الناعم.",
+        "en": "A smooth blend of rich espresso and steamed milk, balancing bold coffee notes with a silky texture. Perfect for those who love their coffee strong, smooth, and perfectly balanced."
+      },
+      "price": 20,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-5156291e-6813-490c-a93a-751a4a0ff929.webp"
+    },
+    {
+      "id": "cmvjbwkd101xsuhp6gp7wx6pa",
+      "categoryId": "cmw58ow4m03vrxc1jmfp102ib",
+      "name": {
+        "ar": "كركديه",
+        "en": "KARKADE"
+      },
+      "description": {
+        "ar": "كركديه بلونه الأحمر الياقوتي الجذاب ونكهته الفاكهية الحمضية المنعشة، يجمع بين الانتعاش والحيوية في مزيج نابض بالألوان والنكهات.",
+        "en": "A refreshing hibiscus infusion with a vibrant ruby-red color and a naturally tangy, fruity flavor, offering a crisp and refreshing sip."
+      },
+      "price": 32,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-0cf2a4c6-7638-4717-a9ed-d45bf489709a.webp"
+    },
+    {
+      "id": "cmvjc3qmp023huhp6qr2amcwh",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "فلات وايت",
+        "en": "FLATWHITE"
+      },
+      "description": {
+        "ar": "جرعتان من الإسبريسو الغني تمتزجان بالحليب المبخّر، تعلوهما طبقة رقيقة من الرغوة المخملية. مذاق قهوة عميق وقوام كريمي ناعم، يجمعان بين القوة والنعومة في تناغم مثالي.",
+        "en": "A smooth, velvety blend of double espresso and steamed milk, finished with a delicate layer of microfoam. Rich in flavor, creamy in texture, and perfectly balanced in every sip."
+      },
+      "price": 22,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-94bde9a9-0eda-40aa-953f-875d1592cafb.webp"
+    },
+    {
+      "id": "cmvjbvdmk01xguhp6czb35zeg",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "ايس لاتيه",
+        "en": "ICED LATTE"
+      },
+      "description": {
+        "ar": "مزيج متناغم من الإسبريسو الغني والحليب البارد، يُقدّم فوق الثلج بقوام كريمي ناعم ومذاق متوازن يجمع بين قوة القهوة ونعومة الحليب في انتعاش مثالي.",
+        "en": "A smooth blend of rich espresso and chilled milk, served over ice for a creamy, refreshing coffee with a perfectly balanced flavor."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-7de52cb8-9525-46e6-ad03-057011e7d3f6.webp"
+    },
+    {
+      "id": "cmvjc08pw022muhp60c427ll2",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "سبانيش لاتيه",
+        "en": "SPANISH LATTE"
+      },
+      "description": {
+        "ar": "مزيج غني من الإسبريسو والحليب الكريمي والحليب المكثّف المحلّى، بقوام مخملي ومذاق متوازن يجمع بين قوة القهوة وحلاوة ناعمة تدلّل حواسك.",
+        "en": "A rich espresso blended with creamy steamed milk and sweet condensed milk, creating a smooth, velvety cup with the perfect balance of bold coffee and sweetness."
+      },
+      "price": 26,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-1ace11e3-cdae-48de-b1d3-73ec50f079bb.webp"
+    },
+    {
+      "id": "cmvj48jth00v2uhp65nhwqczz",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "سان سيباستيان تشيز كيك",
+        "en": "San Sebastian Cheesecake"
+      },
+      "description": {
+        "ar": "تشيز كيك كريمي غني بسطح ذهبي مكرمل وقلب ناعم بقوام يشبه الكاسترد، يجمع بين النكهة الغنية والملمس الحريري في تجربة فاخرة تذوب في الفم.",
+        "en": "A rich, creamy cheesecake with a beautifully caramelized top and a soft, custard-like center, offering an indulgent melt-in-your-mouth experience."
+      },
+      "price": 38,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-b63a7de0-c9d4-46ad-9d3e-1a72ff2778c4.webp"
+    },
+    {
+      "id": "cmx4zwrrg00cdxcx68yx4le33",
+      "categoryId": "cmvjbsr0101wnuhp6lelj3b6l",
+      "name": {
+        "ar": "مياه معدنيه",
+        "en": "Still Water"
+      },
+      "description": {
+        "ar": "مياه",
+        "en": "Water"
+      },
+      "price": 2,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-6ad6bd31-9c20-46d4-b025-4c9d63485846.webp"
+    },
+    {
+      "id": "cmvj47noz00uyuhp6v5y0fpq7",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "كلاي بوت كوكي",
+        "en": "Clay Pot Cookie"
+      },
+      "description": {
+        "ar": "كوكيز دافئ مخبوز طازجًا في وعاء فخاري، بقلب طري وغني بالشوكولاتة الذائبة، يجمع بين الأطراف المخبوزة والقوام الهش والوسط الغني في تجربة دافئة لا تُقاوم.",
+        "en": "A warm, freshly baked cookie served in a clay pot, with a soft, gooey center and rich chocolate flavor for the ultimate comforting treat."
+      },
+      "price": 42,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-be84da27-0806-4deb-b567-17969af2de9d.webp"
+    },
+    {
+      "id": "cmvjc27of022zuhp6zoceyp9h",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "كرامل لاتيه",
+        "en": "CARAMEL LATTE"
+      },
+      "description": {
+        "ar": "مزيج غني من الإسبريسو والحليب المبخّر ولمسات الكراميل الحلوة، بقوام كريمي مخملي ونكهة متوازنة تجمع بين قوة القهوة وحلاوة الكراميل الآسرة.",
+        "en": "A creamy blend of rich espresso, steamed milk, and sweet caramel, creating a smooth, indulgent drink with the perfect touch of sweetness."
+      },
+      "price": 26,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-2e9751a5-9166-43ca-8f07-192bb5bba1b0.webp"
+    },
+    {
+      "id": "cmvj45l1q00uquhp6henlee1h",
+      "categoryId": "cmvj4141400uiuhp63onz490q",
+      "name": {
+        "ar": "شوكلت كوكيز صنداي",
+        "en": "Chocolate Cookies Sundae"
+      },
+      "description": {
+        "ar": "مزيج شهي من كوكيز الشوكولاتة المقرمشة والآيس كريم الكريمي، مغطّى بصوص الشوكولاتة الغني، ليجمع بين القرمشة والنعومة في حلوى مثلّجة لا تُقاوم.",
+        "en": "A delicious blend of chocolate cookies, creamy ice cream, and rich chocolate sauce, creating an irresistible sundae with the perfect mix of crunch and creaminess."
+      },
+      "price": 36,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-f5c2f99e-b3cd-4f9a-a4e1-796edf190a22.webp"
+    },
+    {
+      "id": "cmvjbzb0e0229uhp6w16i4ezt",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "جيبارد هوت تشوكلت",
+        "en": "GEPARD HOT CHOCOLATE"
+      },
+      "description": {
+        "ar": "مزيج مخملي من الكاكاو الغني والحليب المبخر، تعلوه طبقة رقيقة من الرغوة الناعمة. مذاق شوكولاتي سلس، يجمع بين الدفء والراحة في كل رشفة.",
+        "en": "A velvety blend of rich cocoa and steamed milk, topped with a delicate layer of silky foam. Smooth, chocolatey, and wonderfully comforting, bringing warmth and indulgence to every cup."
+      },
+      "price": 28,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-6eadaee9-1d78-4cc9-9cea-fc823a605b66.webp"
+    },
+    {
+      "id": "cmvjbzxc0022huhp6rhx0b0ww",
+      "categoryId": "cmvjbyomn01yauhp6s15rc4ee",
+      "name": {
+        "ar": "أمريكانو",
+        "en": "AMERICANO"
+      },
+      "description": {
+        "ar": "مزيج كلاسيكي من الإسبريسو الغني والماء الساخن، بنكهة قوية ومتوازنة وعبير آسر يبرز أصالة القهوة ونقاء مذاقها. خيار مثالي لعشّاق القهوة السوداء بطعمها الأصيل دون إضافات.",
+        "en": "A timeless blend of rich espresso and hot water, delivering a smooth, bold flavor with a clean finish. Perfect for those who enjoy the pure taste of coffee without milk."
+      },
+      "price": 20,
+      "oldPrice": null,
+      "currency": "SAR",
+      "available": true,
+      "image": "/images/menu/crop-07e98afe-14e2-4c0e-b00f-9b8dfa6c5611.webp"
+    }
+  ],
+  "missing": []
+}
