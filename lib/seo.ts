@@ -22,8 +22,9 @@ export function buildMetadata(lang: Lang): Metadata {
       siteName: site.name[lang],
       title: d.title,
       description: d.description,
+      images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: d.title }],
     },
-    twitter: { card: "summary_large_image", title: d.title, description: d.description },
+    twitter: { card: "summary_large_image", title: d.title, description: d.description, images: ["/opengraph-image.png"] },
     robots: allowIndexing ? { index: true, follow: true } : { index: false, follow: false, googleBot: { index: false, follow: false } },
     formatDetection: { telephone: false },
   };
